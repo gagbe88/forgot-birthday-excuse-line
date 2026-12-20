@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "I have been celebrating your birthday on the 14th for six years, "
-    "and since nobody corrected me, I have decided this is partly your fault."
+    "I did not forget your birthday, I forgot that time moves, "
+    "which also explains the Christmas present and the wedding gift."
 )
 
 
